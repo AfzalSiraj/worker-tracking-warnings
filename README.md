@@ -82,6 +82,4 @@ pip install -r requirements.txt
 - Zhang, Y., et al. (2022). ByteTrack: Multi-object tracking by associating every detection box. *ECCV 2022*.
 - [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) (AGPL-3.0)
 
-Video: [add the source and licence of the clip, e.g. "Pexels, free licence, by <creator>"]
-
 This repository is released under AGPL-3.0, the same licence as Ultralytics.
